@@ -1,59 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Eugene's Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Eugene Adade — data science, machine learning &amp; cloud engineering. Builder of FoodTrace GH.">
+<title>Eugene Adade — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<div class="bg-grid"></div>
+
+<header class="nav">
+  <a href="#" class="logo">EA<span>.</span></a>
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+    <p class="eyebrow">Data Science · Machine Learning · Cloud Engineering</p>
+    <h1>Hey, I'm Eugene.<br>I turn <span class="highlight">data</span> into decisions.</h1>
+    <p class="hero-sub">Math nerd, football analyst, and builder. Currently deep in data science and ML,
+      with an eye on cloud engineering — shipping real systems, not just notebooks.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://github.com/eugeneadade81-design/foodtrace-gh" target="_blank" rel="noopener">See FoodTrace GH →</a>
+      <a class="btn btn-ghost" href="#contact">Get in touch</a>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2><span class="num">01</span> About</h2>
+    <div class="about-grid">
+      <p>
+        I'm Eugene — I love mathematics, the kind of clean logic that shows up everywhere from
+        eigenvectors to expected-goals models. That love for structure pulled me toward
+        <strong>data science and machine learning</strong>, and now I'm pushing further into
+        <strong>cloud engineering</strong>, learning to take models out of a notebook and into
+        systems that actually run.
+      </p>
+      <p>
+        Outside of code, I'm big into sports — football especially, and I go deep into it. Not just
+        casual watching: tactics, form, history, the numbers behind the game. Math and football
+        scratch the same itch for me: patterns hiding in noise.
+      </p>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <h2><span class="num">02</span> Featured Work</h2>
+
+    <article class="project-card featured">
+      <div class="project-info">
+        <span class="tag">Full-stack · Blockchain-adjacent supply chain</span>
+        <h3>FoodTrace GH</h3>
+        <p>A food traceability platform tracking produce from farmer to regulator — manufacturer,
+          drug, and regulator portals, marketplace features, and payment verification, built and
+          shipped end to end.</p>
+        <div class="project-links">
+          <a href="https://github.com/eugeneadade81-design/foodtrace-gh" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card in-progress">
+      <span class="tag">Work in progress</span>
+      <h3>More on the way</h3>
+      <p>A few data science and ML projects are in the works — not polished enough to feature here yet,
+        but you can follow the raw progress on my GitHub while I build them out.</p>
+      <div class="project-links">
+        <a href="https://github.com/eugeneadade81-design?tab=repositories" target="_blank" rel="noopener">All repositories ↗</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="skills" class="section">
+    <h2><span class="num">03</span> Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h4>Data Science &amp; ML</h4>
+        <ul><li>Python</li><li>Pandas / NumPy</li><li>scikit-learn</li><li>Statistical modeling</li></ul>
+      </div>
+      <div class="skill-group">
+        <h4>Cloud &amp; Engineering</h4>
+        <ul><li>Cloud fundamentals (learning)</li><li>Git / GitHub</li><li>APIs &amp; databases</li><li>Full-stack (JS/TS)</li></ul>
+      </div>
+      <div class="skill-group">
+        <h4>Math</h4>
+        <ul><li>Linear algebra</li><li>Probability</li><li>Optimization</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h2><span class="num">04</span> Let's talk</h2>
+    <p>Open to opportunities in data science, ML, or cloud engineering — or just talking football and math.</p>
+    <a class="btn btn-primary big" href="mailto:eugeneadade81@gmail.com">eugeneadade81@gmail.com</a>
+    <div class="socials">
+      <a href="https://github.com/eugeneadade81-design" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Eugene Adade. Built with plain HTML, CSS &amp; a bit of stubbornness.</p>
+</footer>
+
 <script src="script.js"></script>
-
-  <header>
-    <h1>Welcome to My Portfolio</h1>
-    <nav>
-      <ul>
-        <li><a href="#about">About Me</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <section id="about">
-    <h2>About Me</h2>
-    <p>I’m Eugene, passionate about math, computer science, and football analysis. This site showcases my work.</p>
-  </section>
-
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="project-card">
-      <h3>Numerical Linear Algebra Slides</h3>
-      <p>Exploring eigenvalues, eigenvectors, and applications in computer science.</p>
-    </div>
-    <div class="project-card">
-      <h3>Champions League Analysis</h3>
-      <p>Strategic breakdowns of historic matches beyond raw statistics.</p>
-    </div>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:eugene@example.com">eugene@example.com</a></p>
-  </section>
-
-  <footer>
-    <p>&copy; 2026 Eugene</p>
-  </footer>
 </body>
 </html>
-<script src="script.js"></script>
-<div class="project-card">
-  <h3>Matrix Transformation Demo</h3>
-  <canvas id="matrixCanvas" width="400" height="400" style="border:1px solid #000;"></canvas>
-</div>
-<div class="project-card">
-  <h3>Football Probability Chart</h3>
-  <canvas id="footballChart" width="400" height="200"></canvas>
-</div>
